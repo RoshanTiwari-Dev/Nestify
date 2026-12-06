@@ -517,7 +517,7 @@ app.get("/api/messages/history/:userId1/:userId2", (req: Request, res: Response)
 
 httpServer.listen(PORT, () => {
   console.log(`🚀 Nestify Server with WebSocket running on http://localhost:${PORT}`);
-  console.log(`📦 MongoDB URI: ${MONGODB_URI}`);
+  console.log(`📦 MongoDB URI configured: ${Boolean(process.env.MONGODB_URI)}`);
   console.log(`🌍 Environment: ${process.env.NODE_ENV || "development"}`);
 });
 
